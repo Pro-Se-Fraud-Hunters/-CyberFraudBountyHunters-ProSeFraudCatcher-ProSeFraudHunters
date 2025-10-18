@@ -1,0 +1,167 @@
+/private/var/mobile/Containers/Shared/AppGroup/80F45124-5203-4579-BBC7-9BB125FC0F54/.IntuneMAM/com.adobe.Adobe-Reader/Intune-com.adobe.Adobe-Reader-0.txt
+
+2025-10-18T12:56:25.253Z	ERRO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAM611 Config file not found: Config.plist
+2025-10-18T12:56:25.262Z	ERRO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAM611 Is first launch
+2025-10-18T12:56:25.262Z	ERRO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAM611 Config file not found: NBUConfig.plist
+2025-10-18T12:56:25.265Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: mhf exists: no
+2025-10-18T12:56:25.433Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Hooking application delegate class: ACRAppDelegate
+2025-10-18T12:56:25.457Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: In application:willFinishLaunchingWithOptions:
+2025-10-18T12:56:25.459Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAM keychain access group: QFRAMDQVL3.com.microsoft.intune.mam
+2025-10-18T12:56:25.459Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Creating keychain encryption key
+2025-10-18T12:56:25.467Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Created keychain encryption key
+2025-10-18T12:56:25.467Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Keychain keys found: 1
+2025-10-18T12:56:25.468Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Starting private keychain migration.
+2025-10-18T12:56:25.468Z	INFO	com.adobe.Adobe-Reader	tid=5       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Starting public keychain migration.
+2025-10-18T12:56:25.468Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Key not found for migration com.adobe.Adobe-Reader.EMMUPN for migration.
+2025-10-18T12:56:25.468Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Key not found for migration com.adobe.Adobe-Reader.DiagnosticDataOnLaunch for migration.
+2025-10-18T12:56:25.469Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Key not found for migration com.adobe.Adobe-Reader.intune_app_protection_enrollment_id_V1 for migration.
+2025-10-18T12:56:25.469Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Key not found for migration com.adobe.Adobe-Reader.MAMPolicies for migration.
+2025-10-18T12:56:25.469Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Key not found for migration com.adobe.Adobe-Reader.com.microsoft.intune.mam.DontShowManagementStatement for migration.
+2025-10-18T12:56:25.469Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Key not found for migration com.adobe.Adobe-Reader.private for migration.
+2025-10-18T12:56:25.469Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Key not found for migration com.adobe.Adobe-Reader.IntuneMAMDeviceId for migration.
+2025-10-18T12:56:25.469Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Key not found for migration com.adobe.Adobe-Reader.RequireAccounts for migration.
+2025-10-18T12:56:25.477Z	ERRO	com.adobe.Adobe-Reader	tid=5       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: No keys found for migration.
+2025-10-18T12:56:25.478Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Completed private keychain migration.
+2025-10-18T12:56:25.481Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: CMARRetryTimeCustomizeableInterval: No time interval was found for the custom interval timer, defaulting to not targeted
+2025-10-18T12:56:25.481Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAMSharedCache: No Device ID found in keychain, creating new ID string object
+2025-10-18T12:56:25.482Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAMSharedCache: No Device Primary User found in keychain
+2025-10-18T12:56:25.482Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAMCacheManager: No MAM Local Cache found in keychain, creating new cache object
+2025-10-18T12:56:25.482Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAMCacheManager: No MAM V3 Shared Cache found in keychain, constructing from the V2 cache
+2025-10-18T12:56:25.482Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAMCacheManager: No MAM V2 Shared Cache found in keychain, loading V1 cache object
+2025-10-18T12:56:25.482Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAMCacheManager: No MAM Shared Cache found in keychain, creating new cache object
+2025-10-18T12:56:25.482Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: CMARMamCacheManager: Committing caches to data store
+2025-10-18T12:56:25.483Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAMSharedCache: Storing Device Primary User in keychain: (nil)
+2025-10-18T12:56:25.483Z	ERRO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAMSharedCache: MAM611 Storing nil Device Primary Account ID in keychain.
+2025-10-18T12:56:25.483Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: CMARMamCacheManager: Committing caches to data store
+2025-10-18T12:56:25.483Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAMSharedCache: Storing Device Primary User in keychain: (nil)
+2025-10-18T12:56:25.483Z	ERRO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAMSharedCache: MAM611 Storing nil Device Primary Account ID in keychain.
+2025-10-18T12:56:25.484Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: CMARNQfEOTUbJQEYOGnyUEHL : Successfully removed all local MAM state for all users.
+2025-10-18T12:56:25.485Z	ERRO	com.adobe.Adobe-Reader	tid=5       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAM611 First launch resetting state or identity
+2025-10-18T12:56:25.485Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Assuming an MSAL version 1.1.23 or higher is linked
+2025-10-18T12:56:25.486Z	INFO	com.adobe.Adobe-Reader	tid=5       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: CMARApplicationUtils: Party status = 0
+2025-10-18T12:56:25.486Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Application management state: 0x0
+2025-10-18T12:56:25.486Z	INFO	com.adobe.Adobe-Reader	tid=5       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Application management state: 0x0
+2025-10-18T12:56:25.489Z	INFO	com.adobe.Adobe-Reader	tid=5       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: CMARNQfEOTUbJQEYOGnyUEHL : Determining earliest next retry for enrollment timer as (null)
+2025-10-18T12:56:25.489Z	INFO	com.adobe.Adobe-Reader	tid=5       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: CMARNQfEOTUbJQEYOGnyUEHL : resetting the timer
+2025-10-18T12:56:25.507Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: In application:didFinishLaunchingWithOptions:
+2025-10-18T12:56:25.508Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Sending telemetry event for CLM initializing
+2025-10-18T12:56:25.508Z	INFO	com.adobe.Adobe-Reader	tid=8       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: IntuneMAMTelemetry framework not included with app.
+2025-10-18T12:56:25.508Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=,io=                  	 IntuneMAM: Evaluation finished synchronously for Diagnostic with non-compliant. Current identity : 
+2025-10-18T12:56:25.508Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=,io=             	 IntuneMAM: Initializing conditional launch state for identity: 
+2025-10-18T12:56:25.508Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=,io=                  	 IntuneMAM: Completed compliance evaluation with status 0x1000000 for identity 
+2025-10-18T12:56:25.508Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=,io=                  	 IntuneMAM: Sending telemetry event for CLM completing
+2025-10-18T12:56:25.508Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Starting application UI using delegate 'ACRAppDelegate'
+2025-10-18T12:56:25.510Z	INFO	com.adobe.Adobe-Reader	tid=2       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAM_CHECKPOINT: Built with version: 18.0.1 (20230919.5) refs/tags/18.0.1:36b9bc9dfd77d22959de9f251e75f9a2ce7e5b12 local time zone: America/Chicago (CDT) offset -18000 (Daylight)
+2025-10-18T12:56:25.510Z	INFO	com.adobe.Adobe-Reader	tid=2       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAM_CHECKPOINT: Telemetry session id: F7E4BAB8-324C-4DC6-844E-36606E129FAF
+2025-10-18T12:56:25.510Z	INFO	com.adobe.Adobe-Reader	tid=2       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: CMARManagementUtils: No enrolled user present from the Company Portal.
+2025-10-18T12:56:25.510Z	INFO	com.adobe.Adobe-Reader	tid=2       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: CMARManagementUtils: Checking presence SSO extensions
+2025-10-18T12:56:25.510Z	INFO	com.adobe.Adobe-Reader	tid=2       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: CMARManagementUtils: MDM Certificate is not found and no presence of SSO extensions, device is not MDM enrolled.
+2025-10-18T12:56:25.510Z	INFO	com.adobe.Adobe-Reader	tid=2       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: SDK version: 18.0.1; bundle version: 20230919.5
+2025-10-18T12:56:25.510Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: MAM_CHECKPOINT: Application launch time: 0.775293 seconds.
+2025-10-18T12:56:25.518Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Hooking scene delegate class: ACRSceneDelegate
+2025-10-18T12:56:25.519Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Hooking scene delegate class: ACRSceneDelegate
+2025-10-18T12:56:25.519Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Hooking scene delegate class: ACRSceneDelegate
+2025-10-18T12:56:25.523Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: ActivityItemsConfigurationHooks: Hooking ACRRootViewController
+2025-10-18T12:56:25.524Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Require account enforcement not needed because device is not MDM enrolled
+2025-10-18T12:56:25.524Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Require account enforcement not needed because device is not MDM enrolled
+2025-10-18T12:56:25.524Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=(nil),io=(nil)        	 IntuneMAM: Sending telemetry event for CLM initializing
+2025-10-18T12:56:25.524Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=,io=                  	 IntuneMAM: Evaluation finished synchronously for Diagnostic with non-compliant. Current identity : 
+2025-10-18T12:56:25.524Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=,io=                  	 IntuneMAM: Initializing conditional launch state for identity: 
+2025-10-18T12:56:25.524Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=,io=                  	 IntuneMAM: Completed compliance evaluation with status 0x1000000 for identity 
+2025-10-18T12:56:25.524Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=,io=                  	 IntuneMAM: Sending telemetry event for CLM completing
+2025-10-18T12:56:25.524Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Require account enforcement not needed because device is not MDM enrolled
+2025-10-18T12:56:25.524Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Require account enforcement not needed because device is not MDM enrolled
+2025-10-18T12:56:25.529Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: ActivityItemsConfigurationHooks: Hooking UIViewController
+2025-10-18T12:56:25.537Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=(nil),io=(nil)        	 IntuneMAM: CMARScene willEnterForeground
+2025-10-18T12:56:25.537Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=(nil),io=(nil)        	 IntuneMAM: Sending telemetry event for CLM initializing
+2025-10-18T12:56:25.538Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=,io=                  	 IntuneMAM: Evaluation finished synchronously for Diagnostic with non-compliant. Current identity : 
+2025-10-18T12:56:25.538Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=,io=                  	 IntuneMAM: Initializing conditional launch state for identity: 
+2025-10-18T12:56:25.538Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=,io=                  	 IntuneMAM: Completed compliance evaluation with status 0x1000000 for identity 
+2025-10-18T12:56:25.538Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=,io=                  	 IntuneMAM: Sending telemetry event for CLM completing
+2025-10-18T12:56:25.540Z	INFO	com.adobe.Adobe-Reader	tid=10      id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: CMARNQfEOTUbJQEYOGnyUEHL : Determining earliest next retry for enrollment timer as (null)
+2025-10-18T12:56:25.540Z	INFO	com.adobe.Adobe-Reader	tid=10      id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: CMARNQfEOTUbJQEYOGnyUEHL : resetting the timer
+2025-10-18T12:56:26.303Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: ActivityItemsConfigurationHooks: Hooking ACRLaunchSequenceBackgroundViewController
+2025-10-18T12:56:26.316Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: ActivityItemsConfigurationHooks: Hooking ACRSignInLaunchSequenceViewController
+2025-10-18T12:56:26.615Z	INFO	com.adobe.Adobe-Reader	tid=6       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Scaning configuration files
+2025-10-18T12:56:26.723Z	INFO	com.adobe.Adobe-Reader	tid=6       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Configuration scan completed
+2025-10-18T12:56:27.460Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=(nil),io=(nil)        	 IntuneMAM: CMARScene didBecomeActive
+2025-10-18T12:56:27.461Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=(nil),io=(nil)        	 IntuneMAM: CMARviecgCngBdnhqeRykHrZ : Initializing policy view with scene.
+2025-10-18T12:56:27.461Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: ActivityItemsConfigurationHooks: Hooking CMARviecgCngBdnhqeRykHrZ
+2025-10-18T12:56:27.469Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: ActivityItemsConfigurationHooks: Hooking UITrackingElementWindowController
+2025-10-18T12:56:27.471Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: ActivityItemsConfigurationHooks: Hooking UIEditingOverlayViewController
+2025-10-18T12:56:27.472Z	INFO	com.adobe.Adobe-Reader	tid=1       id=,ui=(nil),io=(nil)        	 IntuneMAM: Hiding applications windows for scene: [CMARghWRxZkqghnVpZkAgkMe: 0x10d58ddc0]. Using window level: 1.000000
+2025-10-18T12:56:27.472Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: ActivityItemsConfigurationHooks: Hooking CMARqREomioiDEvBeDYvAInh
+2025-10-18T12:56:30.411Z	VERB	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: CMARUPNUtils: Checking for enrolled MDM User...
+2025-10-18T12:56:31.127Z	INFO	com.adobe.Adobe-Reader	tid=1       id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: ActivityItemsConfigurationHooks: Hooking CMARnfIgSMQBzYWTMgffYuDS
+2025-10-18T12:56:31.170Z	ERRO	com.adobe.Adobe-Reader	tid=18      id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: CMARSensitiveDataScrubber: FORMAT MISMATCH! You are attempting to anonymize sensitive information that does not adhere to intended format. Scrubbing it to a generic anonymized string CMARScrubbed:0e8046a67b621f1e417e8e1045da987ba8842a6432cb199cbeeeb46d3ce0ca0c.
+2025-10-18T12:56:31.170Z	WARN	com.adobe.Adobe-Reader	tid=18      id=(nil),ui=(nil),io=(nil)   	 IntuneMAM: Diagnostic-loadDataStoreDictionary: failed to read data store for identity: CMARSensitiveDataScrubber: FORMAT MISMATCH! You are attempting to anonymize sensitive information that does not adhere to intended format. Scrubbing it to a generic anonymized string CMARScrubbed:0e8046a67b621f1e417e8e1045da987ba8842a6432cb199cbeeeb46d3ce0ca0c., status=1
+
+IntuneEOFSeperator
+/private/var/mobile/Containers/Shared/AppGroup/80F45124-5203-4579-BBC7-9BB125FC0F54/.IntuneMAM/com.adobe.Adobe-Reader/IntuneMAMDiagnosticInfo.txt
+
+{
+  "** Section **: Global State" : {
+    "IntuneMAMDeviceId" : "",
+    "RegisteredAccounts" : [
+
+    ],
+    "RegisteredAccountsNotTargeted" : [
+
+    ],
+    "MAMEnrolledUsers" : [
+
+    ],
+    "RegisteredAccountsFailed" : [
+
+    ],
+    "UPNtoOID" : {
+
+    },
+    "IntuneMAMSettings" : {
+      "ADALClientId" : "CMARScrubbedOID:758c0e9e36716a374478f9727d36c8f61c60317de8567e52ad8f843f049f6a32",
+      "SupportsDarkMode" : true,
+      "ADALLogOverrideDisabled" : true,
+      "ADALRedirectScheme" : "scheme:\/\/com.adobe.Adobe-Reader",
+      "ADALRedirectUri" : "msauth.com.adobe.Adobe-Reader:\/\/auth",
+      "MultiIdentity" : true,
+      "MaxFileProtectionLevel" : "NSFileProtectionCompleteUntilFirstUserAuthentication",
+      "MAMTelemetryDisabled" : true,
+      "AppGroupIdentifiers" : [
+        "group.com.adobe.dc",
+        "group.com.adobe.Adobe-Reader.fileprovider"
+      ]
+    },
+    "DataStore" : {
+      "*SI*" : {
+        "VerboseLoggingExpirationTimestamp" : "2025-10-25 12:56:28 +0000",
+        "com.adobe.Adobe-Reader.DiagnosticDataOnLaunch" : {
+          "AppVersion" : "25.09.50 (20251003.170438)",
+          "SDKVersion" : "18.0.1"
+        },
+        "1583404f17f86f89c986babd48df30e8ab855a16b12bcc53ab946efe48061f10" : "5c352897f25bbdb2054781cef06aba4e60f075aa3a5cfe921faecf326270496c",
+        "com.adobe.Adobe-Reader.private" : {
+          "MigrationState" : {
+
+          },
+          "mamCache.internalLocalCache" : {
+
+          }
+        }
+      }
+    },
+    "SharedCache" : {
+
+    },
+    "AppConfig" : {
+
+    },
+    "OIDtoUPN" : {
+
+    },
+    "AppConfigIsForced" : false,
+    "IntuneMAMDeviceIdSource" : "managementUtils",
+    "EnrollmentIds" : "",
+    "EMM-UPN" : null
+  }
+}
+IntuneEOFSeperator
